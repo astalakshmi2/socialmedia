@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaConnect — Futuristic Social Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-ring"></div>
+    <p>Initializing NovaConnect...</p>
+  </div>
+
+  <canvas id="constellation"></canvas>
+
+  <nav class="navbar glass" data-aos="fade-down" data-aos-duration="800">
+    <div class="brand">
+      <img src="assets/logo.svg" width="36" height="36" alt="NovaConnect logo" />
+      <span>NovaConnect</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#insights">Insights</a></li>
+      <li><a href="#gamification">Gamification</a></li>
+      <li><a href="#ai">AI Lab</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+      <a href="login.html" class="btn btn-ghost">Login</a>
+      <a href="signup.html" class="btn btn-primary">Join Nova</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="hero-eyebrow glass"><i class="fa-solid fa-circle-notch fa-spin"></i> Futuristic social experience</span>
+        <h1 class="hero-title">NovaConnect is where your digital world feels alive.</h1>
+        <p class="hero-sub">A premium social platform built for creators, communities, and real-time connection with stunning motion and luminous glass surfaces.</p>
+        <div class="hero-actions">
+          <a href="signup.html" class="btn btn-primary">Launch your feed</a>
+          <a href="#features" class="btn btn-ghost">Explore features</a>
+        </div>
+        <div class="hero-meta glass">
+          <div>
+            <span>14K</span>
+            <small>Daily active creators</small>
+          </div>
+          <div>
+            <span>98%</span>
+            <small>Engagement lift</small>
+          </div>
+          <div>
+            <span>4.9</span>
+            <small>Rating by creators</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-aos="zoom-in" data-aos-duration="900">
+        <div class="glass hero-card profile-card">
+          <div class="profile-card-header">
+            <span class="badge verified"><i class="fa-solid fa-check"></i> Verified</span>
+            <span class="badge xp">Level 18</span>
+          </div>
+          <div class="profile-summary">
+            <div class="profile-avatar"><span>NC</span></div>
+            <div>
+              <h3>Nova Star</h3>
+              <p>Creator · Voyager · Storyteller</p>
+            </div>
+          </div>
+          <div class="profile-stats">
+            <div><strong>1.2K</strong><span>Followers</span></div>
+            <div><strong>684</strong><span>Following</span></div>
+            <div><strong>278</strong><span>Posts</span></div>
+          </div>
+          <div class="progress-ring">
+            <svg viewBox="0 0 120 120" class="ring-svg">
+              <circle cx="60" cy="60" r="50"></circle>
+              <circle cx="60" cy="60" r="50" class="ring-fill"></circle>
+            </svg>
+            <div class="ring-label">82%</div>
+          </div>
+        </div>
+        <div class="hero-chip glass" data-float="1">
+          <span>Achievement</span>
+          <strong>Moment Maker Badge</strong>
+        </div>
+        <div class="hero-chip glass" data-float="2">
+          <span>Reward</span>
+          <strong>XP +120</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="section-heading" data-aos="fade-up">
+        <small>Core features</small>
+        <h2>Designed for premium connection and content flow.</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card glass" data-aos="fade-up" data-aos-delay="80">
+          <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h3>Realtime chat</h3>
+          <p>Live typing, read receipts, voice notes, and emoji-rich conversations.</p>
+        </article>
+        <article class="feature-card glass" data-aos="fade-up" data-aos-delay="160">
+          <div class="feature-icon"><i class="fa-solid fa-user-check"></i></div>
+          <h3>Smart profiles</h3>
+          <p>Level progression, badges, verified status, and profile frames.</p>
+        </article>
+        <article class="feature-card glass" data-aos="fade-up" data-aos-delay="240">
+          <div class="feature-icon"><i class="fa-solid fa-chart-simple"></i></div>
+          <h3>Analytics studio</h3>
+          <p>Engagement snapshots, trending hashtags, and creator growth metrics.</p>
+        </article>
+        <article class="feature-card glass" data-aos="fade-up" data-aos-delay="320">
+          <div class="feature-icon"><i class="fa-solid fa-robot"></i></div>
+          <h3>AI companion</h3>
+          <p>Caption, hashtag, and mood suggestions built into your publishing workflow.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="insights section-surface" id="insights">
+      <div class="insights-grid">
+        <div class="insights-card glass" data-aos="fade-right" data-aos-duration="900">
+          <div class="insights-card-head">
+            <span class="pill">Realtime analytics</span>
+            <div class="data-pill"><i class="fa-solid fa-meteor"></i> Nova Pulse</div>
+          </div>
+          <h3>Analytics dashboard</h3>
+          <p>Monitor weekly activity, follower growth, and your most popular posts in one premium dashboard.</p>
+          <div class="insights-values">
+            <div class="insight-stat">
+              <strong>+82%</strong>
+              <small>Profile interactions</small>
+            </div>
+            <div class="insight-stat accent">
+              <strong>4.9 / 5</strong>
+              <small>Creator satisfaction</small>
+            </div>
+          </div>
+          <div class="metric-chip"><i class="fa-solid fa-chart-line"></i> 34% engagement lift</div>
+          <div class="metric-chip"><i class="fa-solid fa-fire"></i> Trending hashtags powered by AI</div>
+        </div>
+        <div class="insights-grid-inner" data-aos="fade-left" data-aos-duration="900">
+          <div class="metric-panel glass">
+            <span>Followers Growth</span>
+            <strong>+1.8K</strong>
+          </div>
+          <div class="metric-panel glass">
+            <span>Likes</span>
+            <strong>58.9K</strong>
+          </div>
+          <div class="metric-panel glass">
+            <span>Weekly Activity</span>
+            <strong>7.4h</strong>
+          </div>
+          <div class="chart-card glass">
+            <div class="chart-title">Popular post pulse</div>
+            <div class="chart-graph"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gamification" id="gamification">
+      <div class="section-heading" data-aos="fade-up">
+        <small>Gamification</small>
+        <h2>Stay motivated with rewards, leaderboards and daily momentum.</h2>
+      </div>
+      <div class="gamification-cards">
+        <div class="game-card glass" data-aos="zoom-in" data-aos-delay="80">
+          <i class="fa-solid fa-gift"></i>
+          <h3>Daily login streaks</h3>
+          <p>Collect bonuses each day you check in and watch your XP surge.</p>
+        </div>
+        <div class="game-card glass" data-aos="zoom-in" data-aos-delay="160">
+          <i class="fa-solid fa-trophy"></i>
+          <h3>Leaderboard</h3>
+          <p>Rise through the ranks by posting, engaging, and creating community moments.</p>
+        </div>
+        <div class="game-card glass" data-aos="zoom-in" data-aos-delay="240">
+          <i class="fa-solid fa-medal"></i>
+          <h3>Achievement badges</h3>
+          <p>Earn rare badges for creative streaks, top posts, and social momentum.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-lab" id="ai">
+      <div class="section-heading" data-aos="fade-up">
+        <small>AI features</small>
+        <h2>Smart writing, hashtag generation, and mood-aware suggestions.</h2>
+      </div>
+      <div class="ai-grid">
+        <div class="ai-card glass" data-aos="fade-up" data-aos-delay="80">
+          <i class="fa-solid fa-lightbulb"></i>
+          <h3>Caption generator</h3>
+          <p>Instantly craft premium captions that match your mood and audience tone.</p>
+        </div>
+        <div class="ai-card glass" data-aos="fade-up" data-aos-delay="160">
+          <i class="fa-solid fa-hashtag"></i>
+          <h3>Hashtag suggestions</h3>
+          <p>Find trending tags and amplify reach intelligently.</p>
+        </div>
+        <div class="ai-card glass" data-aos="fade-up" data-aos-delay="240">
+          <i class="fa-solid fa-face-smile"></i>
+          <h3>Emoji mood assistant</h3>
+          <p>Add the perfect reactions and vibe to every story you share.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer glass" data-aos="fade-up" data-aos-duration="900">
+    <p>&copy; 2026 NovaConnect. Built for premium social experiences.</p>
+    <div class="footer-links">
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Support</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

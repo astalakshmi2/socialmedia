@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaConnect — Sign up</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-shell auth-shell">
+    <div class="auth-panel glass" data-aos="fade-up" data-aos-duration="800">
+      <div class="auth-header">
+        <div class="brand small"><i class="fa-solid fa-globe"></i> NovaConnect</div>
+        <p>Create your futuristic profile and start sharing the next wave of content.</p>
+      </div>
+      <form class="auth-form" id="signupForm">
+        <label>Full name</label>
+        <input type="text" name="name" placeholder="Your name" required />
+        <label>Username</label>
+        <input type="text" name="username" placeholder="@yourname" required />
+        <label>Email</label>
+        <input type="email" name="email" placeholder="you@nova.com" required />
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Choose a strong password" required />
+        <button class="btn btn-primary full-width">Create account</button>
+      </form>
+      <div class="auth-footer">
+        <span>Already onboard?</span>
+        <a href="login.html" class="link-button">Sign in</a>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+/* Theme palette tokens for NovaConnect */
+:root {
+  --bg: #05010f;
+  --bg-secondary: rgba(19, 10, 43, 0.72);
+  --surface: rgba(255, 255, 255, 0.08);
+  --surface-strong: rgba(255, 255, 255, 0.12);
+  --border: rgba(255, 255, 255, 0.14);
+  --text: #f7f4ff;
+  --text-secondary: #b9afe0;
+  --muted: #8f86b5;
+  --accent: #7c3aed;
+  --accent-soft: #6d80ff;
+  --success: #22c55e;
+  --warn: #fb7185;
+  --shadow-lg: 0 36px 120px rgba(0, 0, 0, 0.35);
+  --shadow-soft: 0 18px 70px rgba(0, 0, 0, 0.2);
+}
